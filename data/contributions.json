@@ -1,17 +1,17 @@
 {
   "username": "abhinavaby",
-  "generated_at": "2026-11-28T11:58:35Z",
+  "generated_at": "2026-11-29T12:09:57Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 1147,
+  "total_contributions": 1144,
   "active_days": 273,
   "avg_per_active_day": 4.2,
   "current_streak": {
-    "length": 1,
+    "length": 2,
     "start": "2026-11-27",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "longest_streak": {
     "length": 30,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 4
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -33,7 +33,7 @@
     },
     {
       "month": "2026-01",
-      "total": 196
+      "total": 195
     },
     {
       "month": "2026-02",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 35
+      "total": 37
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 4
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -271,7 +243,7 @@
     },
     {
       "date": "2026-01-10",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-01-11",
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 2
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
